@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/*  บังคับทั้งแอปใช้ Kanit */
+@layer base {
+  html,
+  body,
+  #root {
+    font-family: "Kanit", system-ui, sans-serif;
+  }
+}
